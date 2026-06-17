@@ -167,6 +167,18 @@
   .mt-\[20px\] {
     margin-top: 20px;
   }
+  .mt-\[30px\] {
+    margin-top: 30px;
+  }
+  .mt-\[35px\] {
+    margin-top: 35px;
+  }
+  .mt-\[50px\] {
+    margin-top: 50px;
+  }
+  .mt-\[px\] {
+    margin-top: px;
+  }
   .flex {
     display: flex;
   }
@@ -228,6 +240,9 @@
   }
   .p-\[30px\] {
     padding: 30px;
+  }
+  .text-center {
+    text-align: center;
   }
   .text-\[30px\] {
     font-size: 30px;
