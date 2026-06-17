@@ -244,11 +244,26 @@
   .text-center {
     text-align: center;
   }
+  .text-\[4px\] {
+    font-size: 4px;
+  }
   .text-\[30px\] {
     font-size: 30px;
   }
   .text-\[40px\] {
     font-size: 40px;
+  }
+  .text-\[42px\] {
+    font-size: 42px;
+  }
+  .text-\[43px\] {
+    font-size: 43px;
+  }
+  .text-\[45px\] {
+    font-size: 45px;
+  }
+  .text-\[\#2563EB\] {
+    color: #2563EB;
   }
   .text-\[w\] {
     color: w;
@@ -271,6 +286,11 @@
   .lg\:hidden {
     @media (width >= 64rem) {
       display: none;
+    }
+  }
+  .lg\:max-w-\[1200px\] {
+    @media (width >= 64rem) {
+      max-width: 1200px;
     }
   }
   .lg\:p-\[20px\] {
