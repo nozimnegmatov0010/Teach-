@@ -200,6 +200,9 @@
   .resize {
     resize: both;
   }
+  .flex-col {
+    flex-direction: column;
+  }
   .items-center {
     align-items: center;
   }
@@ -211,6 +214,9 @@
   }
   .gap-\[20px\] {
     gap: 20px;
+  }
+  .gap-\[30px\] {
+    gap: 30px;
   }
   .rounded-2xl {
     border-radius: var(--radius-2xl);
@@ -225,6 +231,9 @@
   .border-2 {
     border-style: var(--tw-border-style);
     border-width: 2px;
+  }
+  .bg-\[\#0F172A\] {
+    background-color: #0F172A;
   }
   .bg-\[\#EA580C\] {
     background-color: #EA580C;
@@ -262,8 +271,17 @@
   .text-\[45px\] {
     font-size: 45px;
   }
+  .text-\[50px\] {
+    font-size: 50px;
+  }
   .text-\[\#2563EB\] {
     color: #2563EB;
+  }
+  .text-\[\#FACC15\] {
+    color: #FACC15;
+  }
+  .text-\[50\] {
+    color: 50;
   }
   .text-\[w\] {
     color: w;
